@@ -1,5 +1,7 @@
-# Jess Chan
+# ECO-SYS Data Quality Observer
 
-![ Jess Chan ](https://github.com/thecodercoder.png?size=200)
+**Domain:** Analytics and data systems
 
-GitHub profile: https://github.com/thecodercoder
+**Project concept:** Support data quality, streaming analytics, metrics, and transparent decision dashboards.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
