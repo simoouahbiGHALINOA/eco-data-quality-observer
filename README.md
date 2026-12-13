@@ -440,13 +440,13 @@ NEXT to: Ghali and Noa
 <!-- Account verification: simoouahbiGHALINOA -->
 
 <!-- ECO-SYS PROFILE START -->
-## 🗃️ 📊 👁️ 📟 🧰 🧆 🐳 Data Quality Observer
+## 🗃️ Data Quality Observer
 
-**About:** Data Quality Observer is an ECO-SYS project concept for Analytics and data systems, documented in a dedicated repository.
+**About 📊:** Data Quality Observer is an ECO-SYS project concept for 👁️ Analytics and data systems, documented in a dedicated repository.
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-data-quality-observer/](https://simoouahbighalinoa.github.io/eco-data-quality-observer/)
+📟 **Website:** [https://simoouahbighalinoa.github.io/eco-data-quality-observer/](https://simoouahbighalinoa.github.io/eco-data-quality-observer/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧆
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🐳 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
